@@ -1,12 +1,11 @@
 package com.iamsrahimi.mangomusic;
 
+import com.iamsrahimi.mangomusic.config.DatabaseConfig;
 import com.iamsrahimi.mangomusic.data.*;
-import com.mangomusic.config.DatabaseConfig;
-import com.mangomusic.data.*;
-import com.mangomusic.ui.HomeScreen;
-import com.mangomusic.ui.ReportsScreen;
-import com.mangomusic.ui.SearchScreen;
-import com.mangomusic.ui.SpecialReportsScreen;
+import com.iamsrahimi.mangomusic.ui.HomeScreen;
+import com.iamsrahimi.mangomusic.ui.ReportsScreen;
+import com.iamsrahimi.mangomusic.ui.SearchScreen;
+import com.iamsrahimi.mangomusic.ui.SpecialReportsScreen;
 
 public class Main {
 
